@@ -1,6 +1,6 @@
 # Event Management and Ticketing System
 
-**Subject:** FSD Skill Development Lab
+**Subject:** Skill Development 
 **Stack:** HTML, CSS, vanilla JavaScript (frontend) · Node.js + Express.js (backend) · JSON file (database)
 
 Users can browse events, search and filter them, register, log in, book tickets and pay through a **demo checkout**. An administrator can add, edit and delete events and see dashboard statistics.
